@@ -50,7 +50,7 @@ available:  Backend · Fullstack · Cloud roles
 
 ## Academics
 
-**85.75% cumulative average** (≈ 3.9/4.0 GPA), with distinctions in 19 of 20 modules completed.
+**85.75% cumulative average** (≈ 3.9/4.0 GPA), with distinctions in 23 of 24 modules completed.
 
 ![Golden Key](https://img.shields.io/badge/Golden%20Key-Member-D4AF37?style=for-the-badge) Member of the **Golden Key International Honour Society** (since 12 May 2026), an invitation-only society recognising the top 15% of students.
 
