@@ -138,7 +138,17 @@ Application that links freelancers and clients together.
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+### [TutorBridge](https://github.com/ST10439147/Tutorbridge)
+Tutoring platform built in a team of four: a **TypeScript / Express REST API** on MongoDB Atlas (Swagger docs, GitHub Actions CI, hosted on Azure) serving a **Kotlin / Jetpack Compose** Android app with two-phase booking, chat and push, Google Calendar sync, QR check-in and offline sync.
+
+`TypeScript` `Node.js` `MongoDB` `Kotlin` `Firebase`
+
+<a href="https://youtu.be/15W6me7PNA4"><img src="https://img.youtube.com/vi/15W6me7PNA4/hqdefault.jpg" width="100%" alt="Watch the TutorBridge demo on YouTube" /></a>
+
+</td>
+<td width="50%" valign="top">
 
 ### [Global Logistics Management System](https://github.com/ST10439147/GLMS)
 Logistics platform for managing regional clients, contracts (Draft → Active → Expired / On Hold, with signed PDF agreements) and service requests. **Blazor Server** frontend talks to a separate **ASP.NET Core REST API** over JWT, with role-based access (Admin, Manager, Viewer), live currency conversion and **Docker Compose** deployment.
